@@ -1,0 +1,65 @@
+[2026-03-20 22:52:14] [INFO    ] [client] Binance Futures Testnet client initialized.
+[2026-03-20 22:52:23] [INFO    ] [client] Ping successful.
+[2026-03-20 22:52:23] [ERROR   ] [client] Failed to fetch account info: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-03-20 22:52:48] [INFO    ] [client] Binance Futures Testnet client initialized.
+[2026-03-20 22:52:49] [INFO    ] [client] Ping successful.
+[2026-03-20 22:52:50] [ERROR   ] [client] Failed to fetch account info: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-03-20 22:52:50] [INFO    ] [orders] Placing MARKET BUY | BTCUSDT | qty=0.066 | price=0.89
+[2026-03-20 22:52:51] [INFO    ] [client] Binance Futures Testnet client initialized.
+[2026-03-20 22:52:51] [INFO    ] [client] Creating order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.066}
+[2026-03-20 22:52:52] [ERROR   ] [client] Binance API Error: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-03-20 22:52:52] [ERROR   ] [app] UI Order FAILED: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-03-20 22:53:00] [INFO    ] [client] Binance Futures Testnet client initialized.
+[2026-03-20 22:53:02] [INFO    ] [client] Ping successful.
+[2026-03-20 22:53:02] [INFO    ] [client] Binance Futures Testnet client initialized.
+[2026-03-20 22:53:03] [INFO    ] [client] Ping successful.
+[2026-03-20 22:53:04] [ERROR   ] [client] Failed to fetch account info: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-03-20 22:53:04] [ERROR   ] [client] Failed to fetch open orders: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+[2026-03-20 22:58:02] [INFO    ] [client] Server time offset calculated: -311231ms
+[2026-03-20 22:58:05] [INFO    ] [client] Ping successful.
+[2026-03-20 22:58:11] [INFO    ] [client] Server time offset calculated: -311243ms
+[2026-03-20 22:58:14] [INFO    ] [client] Ping successful.
+[2026-03-20 22:58:14] [INFO    ] [orders] Placing MARKET BUY | BTCUSDT | qty=0.001
+[2026-03-20 22:58:15] [INFO    ] [client] Server time offset calculated: -311274ms
+[2026-03-20 22:58:17] [INFO    ] [client] Creating order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+[2026-03-20 22:58:18] [ERROR   ] [client] Binance API Error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+[2026-03-20 22:58:18] [ERROR   ] [app] UI Order FAILED: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+[2026-03-20 22:58:35] [INFO    ] [client] Server time offset calculated: -311309ms
+[2026-03-20 22:58:37] [INFO    ] [client] Ping successful.
+[2026-03-20 22:58:38] [INFO    ] [orders] Placing MARKET BUY | BTCUSDT | qty=1000.0
+[2026-03-20 22:58:39] [INFO    ] [client] Server time offset calculated: -311231ms
+[2026-03-20 22:58:40] [INFO    ] [client] Creating order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 1000.0}
+[2026-03-20 22:58:41] [ERROR   ] [client] Binance API Error: APIError(code=-2027): Exceeded the maximum allowable position at current leverage.
+[2026-03-20 22:58:41] [ERROR   ] [app] UI Order FAILED: APIError(code=-2027): Exceeded the maximum allowable position at current leverage.
+[2026-03-20 22:58:59] [INFO    ] [client] Server time offset calculated: -311398ms
+[2026-03-20 22:59:02] [INFO    ] [client] Ping successful.
+[2026-03-20 22:59:17] [INFO    ] [client] Server time offset calculated: -311266ms
+[2026-03-20 22:59:19] [INFO    ] [client] Ping successful.
+[2026-03-20 22:59:20] [INFO    ] [orders] Placing MARKET BUY | BTCUSDT | qty=50.0 | price=100.0 | stopPrice=90.0
+[2026-03-20 22:59:21] [INFO    ] [client] Server time offset calculated: -311249ms
+[2026-03-20 22:59:22] [INFO    ] [client] Creating order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 50.0}
+[2026-03-20 22:59:23] [ERROR   ] [client] Binance API Error: APIError(code=-2019): Margin is insufficient.
+[2026-03-20 22:59:23] [ERROR   ] [app] UI Order FAILED: APIError(code=-2019): Margin is insufficient.
+[2026-03-20 22:59:42] [INFO    ] [client] Server time offset calculated: -311243ms
+[2026-03-20 22:59:44] [INFO    ] [client] Ping successful.
+[2026-03-20 22:59:57] [INFO    ] [client] Server time offset calculated: -311232ms
+[2026-03-20 23:00:02] [INFO    ] [client] Ping successful.
+[2026-03-20 23:00:02] [INFO    ] [orders] Placing MARKET SELL | BTCUSDT | qty=45.0 | price=100.0 | stopPrice=123.0
+[2026-03-20 23:00:05] [INFO    ] [client] Server time offset calculated: -311314ms
+[2026-03-20 23:00:06] [INFO    ] [client] Creating order with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 45.0}
+[2026-03-20 23:00:07] [ERROR   ] [client] Binance API Error: APIError(code=-2019): Margin is insufficient.
+[2026-03-20 23:00:07] [ERROR   ] [app] UI Order FAILED: APIError(code=-2019): Margin is insufficient.
+[2026-03-20 23:01:31] [INFO    ] [client] Server time offset calculated: -311244ms
+[2026-03-20 23:01:33] [INFO    ] [client] Ping successful.
+[2026-03-20 23:01:34] [INFO    ] [orders] Placing MARKET BUY | BTCUSDT | qty=0.001 | price=0.002
+[2026-03-20 23:01:35] [INFO    ] [client] Server time offset calculated: -311293ms
+[2026-03-20 23:01:37] [INFO    ] [client] Creating order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+[2026-03-20 23:01:38] [ERROR   ] [client] Binance API Error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+[2026-03-20 23:01:38] [ERROR   ] [app] UI Order FAILED: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+[2026-03-20 23:02:19] [INFO    ] [client] Server time offset calculated: -311235ms
+[2026-03-20 23:02:21] [INFO    ] [client] Ping successful.
+[2026-03-20 23:02:22] [INFO    ] [orders] Placing MARKET BUY | BTCUSDT | qty=0.002 | price=0.002
+[2026-03-20 23:02:23] [INFO    ] [client] Server time offset calculated: -311240ms
+[2026-03-20 23:02:24] [INFO    ] [client] Creating order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+[2026-03-20 23:02:28] [INFO    ] [client] Order response: {'orderId': 12901649214, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJe71d23a4e129aba17b9d1e', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1774027637040}
+[2026-03-20 23:02:28] [INFO    ] [app] UI Order SUCCESS | {'orderId': 12901649214, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.002', 'executedQty': '0.000', 'avgPrice': '0.00', 'price': '0.00', 'stopPrice': '0.00'}
